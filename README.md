@@ -1,6 +1,6 @@
 # Seoly Digital website
 
-The website for [Seoly Digital](https://www.seoly.co.uk/), a Newcastle freelancer offering marketing, video editing, AI automation and remote staff sourcing.
+The website for [Seoly Digital](https://www.seoly.co.uk/), a Newcastle freelancer offering marketing, video editing, AI automation and managed remote staff.
 
 Plain HTML, CSS and a few lines of JavaScript, hosted on Vercel. There is no build step.
 
