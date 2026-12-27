@@ -1,6 +1,6 @@
 # Seoly Digital website
 
-The website for [Seoly Digital](https://www.seoly.co.uk/), a Newcastle business offering local SEO, Google Business Profile management and websites.
+The website for [Seoly Digital](https://www.seoly.co.uk/), a Newcastle freelancer offering local SEO, Google Business Profile management and websites.
 
 Plain HTML, CSS and a few lines of JavaScript, hosted on Vercel. There is no build step.
 
